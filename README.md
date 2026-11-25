@@ -2,7 +2,7 @@
 
 ![Trace Desk: USDT Investigator](docs/social-preview.jpg)
 
-**[▶ Open the live demo](https://brandoncandela.github.io/usdt-investigator/)** · [Portfolio](https://brandoncandela.github.io/) · [LinkedIn](https://www.linkedin.com/in/brandon-candela/) · Built by Brandon Candela, CAMS, PMP
+**[▶ Open the live demo](https://brandoncandela.github.io/usdt-investigator/)** · [Technical case study](https://brandoncandela.github.io/case-studies/trace-desk.html) · [Portfolio](https://brandoncandela.github.io/) · [LinkedIn](https://www.linkedin.com/in/brandon-candela/) · Built by Brandon Candela, CAMS, PMP
 
 > **What this shows:** a reproducible blockchain investigation built from raw Ethereum node data: transaction evidence, a two-hop wallet graph and a written analyst report.
 
