@@ -1,5 +1,7 @@
 # Trace Desk: USDT Investigator
 
+[![CI](https://github.com/brandoncandela/usdt-investigator/actions/workflows/ci.yml/badge.svg)](https://github.com/brandoncandela/usdt-investigator/actions/workflows/ci.yml)
+
 ![Trace Desk: USDT Investigator](docs/social-preview.jpg)
 
 **[▶ Open the live demo](https://brandoncandela.github.io/usdt-investigator/)** · [Technical case study](https://brandoncandela.github.io/case-studies/trace-desk.html) · [Portfolio](https://brandoncandela.github.io/) · [LinkedIn](https://www.linkedin.com/in/brandon-candela/) · Built by Brandon Candela, CAMS, PMP
